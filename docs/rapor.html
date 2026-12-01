@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumera Proje Özeti</title>
+<style>
+  :root {
+    --ink: #1c1917; --muted: #57534e; --line: #e7e5e4; --bg: #ffffff; --soft: #f5f5f4;
+    --accent: #e11d48; --ok: #15803d; --ok-bg: #f0fdf4; --warn-bg: #fff7ed; --warn: #c2410c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f5f5f4; --muted: #a8a29e; --line: #3a3532; --bg: #1c1917; --soft: #292524;
+      --accent: #fb7185; --ok: #4ade80; --ok-bg: #14261b; --warn-bg: #2a1d12; --warn: #fb923c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 13px/1.45 -apple-system, "Segoe UI", Inter, system-ui, sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 28px 16px 40px; }
+  header { border-bottom: 3px solid var(--accent); padding-bottom: 10px; margin-bottom: 14px; }
+  .kicker { color: var(--accent); font-weight: 700; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: 21px; line-height: 1.25; margin: 4px 0 6px; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .question { background: var(--soft); border-left: 4px solid var(--accent); padding: 9px 12px; margin: 0 0 14px; border-radius: 0 8px 8px 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; }
+  section { break-inside: avoid; margin-bottom: 8px; }
+  h2 { font-size: 13.5px; margin: 6px 0 4px; display: flex; gap: 7px; align-items: baseline; }
+  h2 .n { background: var(--accent); color: #fff; border-radius: 50%; width: 19px; height: 19px; flex: none;
+          display: inline-grid; place-items: center; font-size: 11px; }
+  p { margin: 0 0 5px; }
+  ul { margin: 0 0 5px; padding-left: 17px; }
+  li { margin-bottom: 2px; }
+  b { font-weight: 650; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 6px; }
+  th, td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.best td { font-weight: 700; }
+  .wide { grid-column: 1 / -1; }
+  .verdicts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 4px 0 10px; }
+  .v { background: var(--ok-bg); border-radius: 8px; padding: 8px 11px; }
+  .v b:first-child { color: var(--ok); }
+  .limits { background: var(--warn-bg); border-radius: 8px; padding: 8px 12px; }
+  .limits h2 { color: var(--warn); margin-top: 0; }
+  code { background: var(--soft); padding: 0 4px; border-radius: 4px; font-size: 11.5px; }
+  footer { color: var(--muted); font-size: 11px; margin-top: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
+  @media (max-width: 640px) { .grid, .verdicts { grid-template-columns: 1fr; } }
+  @page { size: A4; margin: 8mm 10mm; }
+  @media print {
+    :root { --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --bg:#fff; --soft:#f5f5f4; --accent:#e11d48;
+            --ok:#15803d; --ok-bg:#f0fdf4; --warn-bg:#fff7ed; --warn:#c2410c; }
+    body { font-size: 9.6px; line-height: 1.3; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    main { padding: 0; max-width: none; }
+    header { margin-bottom: 8px; padding-bottom: 6px; } .question { margin-bottom: 8px; padding: 6px 10px; }
+    .verdicts { margin-bottom: 6px; } .v, .limits { padding: 6px 10px; } section { margin-bottom: 4px; }
+    h1 { font-size: 16px; } h2 { font-size: 11px; margin: 3px 0 3px; } table { font-size: 9.6px; }
+    th, td { padding: 2px 6px; }
+    .grid { grid-template-columns: 1fr 1fr; } .verdicts { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker">Proje özeti · Lumera</div>
+  <h1>Afet Toplanma Alanlarında Makine Öğrenmesiyle Güneş Enerjisi Kestirimi ve Kesinti Dayanıklılığı: Konya Örneği</h1>
+  <div class="meta">Ekip: Esma Nur Yokuş, Cemile Kevser Alan, Eda Kılınç, Erva Bolat · İnönü Üniversitesi Bilgisayar Mühendisliği · Kod: github.com/EsmaNurYokus/lumera</div>
+</header>
+
+<p class="question"><b>Araştırma sorusu:</b> Ölçülmüş saatlik PV verisinden öğrenen bir model, basit doğrusal modelden daha az hata yapar mı? Bu hata farkı, deprem veya sel sonrası şebeke kesintisinde toplanma alanının kritik yükünü (aydınlatma, telefon şarjı, iletişim) karşılama oranını ne kadar değiştirir?</p>
+
+<div class="verdicts">
+  <div class="v"><b>H1 desteklendi.</b> Gradient Boosting'in gündüz hatası 14,7 W; doğrusal modelin (B1) 23,4 W. GB, B1'den 10 ayın 10'unda daha iyi (Wilcoxon p ≈ 0,001).</div>
+  <div class="v"><b>H2 desteklendi.</b> GB tahmini, karşılama oranını gerçek üretime göre medyanda 0,19 yüzde puanı saptırıyor; ortalamaya dayalı tahmin (B0) 0,51 saptırıyor. Kötü günlerde (%90'lık dilim) fark daha belirgin: 2,7'ye karşı 12 yüzde puanı.</div>
+</div>
+
+<div class="grid">
+<section>
+  <h2><span class="n">1</span>Veri</h2>
+  <p>Selçuk Üniversitesi ve Konya Teknik Üniversitesi araştırmacılarının açık veri seti (Zenodo, CC BY 4.0): bir deneysel çatı sistemi, farklı yönlere bakan 5 panel, <b>7.080 saatlik kayıt</b> (295 gün, 1 Ocak – 22 Ekim). Modelleri <b>yalnızca bu veriyle, sıfırdan</b> eğittik; hazır model ya da başka veri kullanmadık.</p>
+  <p>Her satırı "bir saat + bir panel" olacak şekilde <b>uzun formata</b> çevirdik (35.400 satır). Böylece tek bir model, panelin yönünü güneş geliş açısından öğreniyor.</p>
+</section>
+
+<section>
+  <h2><span class="n">2</span>Veride bulduğumuz sorunlar</h2>
+  <ul>
+    <li>Excel'de başlık satırı yok; sütun adlarını Readme'den atadık.</li>
+    <li><b>Total PV Power</b>, 5 panelin toplamına tam olarak eşit. Girdi olarak kullanılırsa model cevabı görmüş olur (<b>sızıntı</b>); bu yüzden kullanmadık.</li>
+    <li>"Dewpoint" sütunu satırların %91'inde sıcaklıktan büyük. Çiy noktası sıcaklığı geçemeyeceği için bu sütun aslında <b>bağıl nem</b> olmalı.</li>
+    <li>Rüzgâr hızında en yüksek değer 52; birim m/s değil, büyük ihtimalle km/h. Kasım ve Aralık ayları veride yok.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">3</span>Modeller</h2>
+  <ul>
+    <li><b>B0 · İklimsel ortalama:</b> "Bu saatte ortalama ne üretiyordu?" Havayı hiç bilmiyor.</li>
+    <li><b>B1 · Doğrusal fiziksel:</b> P ≈ a·G·cosθ + b·G + c·G·T (G: ışınım, θ: geliş açısı, T: sıcaklık).</li>
+    <li><b>Random Forest:</b> Çok sayıda karar ağacının ortalaması.</li>
+    <li><b>Gradient Boosting:</b> Ağaçlar sırayla kuruluyor, her ağaç bir öncekinin hatasını düzeltiyor.</li>
+  </ul>
+  <p><b>Girdiler:</b> ışınım, geliş açısı, sıcaklık, nem, rüzgâr, basınç, hava kodu ve saat/gün (sin+cos). Gece üretim sıfır olduğundan modelleri yalnızca gündüz saatleriyle eğittik.</p>
+</section>
+
+<section>
+  <h2><span class="n">4</span>Dürüst doğrulama</h2>
+  <p>Ardışık saatler birbirine çok benzer; veriyi rastgele bölersek model ezberler ve olduğundan iyi görünür. Bu yüzden <b>aylık blok çapraz doğrulama</b> yaptık:</p>
+  <ul>
+    <li>Her ay sırayla test ayı oldu; model kalan aylarla eğitildi (10 tur).</li>
+    <li>Test ayına bitişik 1 gün eğitimden çıkarıldı (tampon).</li>
+    <li>Ayarlar (hiperparametreler) test ayına hiç bakmadan, yalnızca eğitim aylarında seçildi.</li>
+  </ul>
+  <p>Böylece her tahmin, o ayı <b>hiç görmemiş</b> bir modelden geliyor. Toplamda yaklaşık 480 model eğitildi (yalnızca CPU, ~3,5 dakika).</p>
+</section>
+
+<section class="wide">
+  <h2><span class="n">5</span>Sonuçlar (yalnızca gündüz saatleri)</h2>
+  <table>
+    <thead><tr><th>Model</th><th class="num">MAE (W)</th><th class="num">R²</th><th class="num">Görülmemiş panelde MAE (W)</th><th>Yorum</th></tr></thead>
+    <tbody>
+      <tr><td>B0 · İklimsel ortalama</td><td class="num">42,0</td><td class="num">0,53</td><td class="num">44,2</td><td>Bulutlu günleri göremiyor</td></tr>
+      <tr><td>B1 · Doğrusal fiziksel</td><td class="num">23,4</td><td class="num">0,84</td><td class="num">24,0</td><td>Fizik tek başına iyi bir başlangıç</td></tr>
+      <tr class="best"><td>Random Forest</td><td class="num">14,5</td><td class="num">0,93</td><td class="num">15,4</td><td>En düşük hata</td></tr>
+      <tr><td>Gradient Boosting</td><td class="num">14,7</td><td class="num">0,93</td><td class="num">15,6</td><td>RF'ye çok yakın; B1'den ~%37 daha iyi</td></tr>
+    </tbody>
+  </table>
+  <p><b>Görülmemiş panel testi (LOPO):</b> Bir paneli eğitimden tamamen çıkarınca hata yalnızca ~1 W arttı; model, hiç görmediği bir panel yönüne de genelleyebiliyor. En önemli girdiler <b>panele düşen ışınım (G·cosθ)</b>, ışınım ve geliş açısı çıktı; hava değişkenlerinin etkisi küçük.</p>
+</section>
+
+<section>
+  <h2><span class="n">6</span>Kesinti simülasyonu</h2>
+  <p>Her toplanma alanının kişi sayısı, panel sayısı ve bataryası var. Simülasyon saat saat ilerliyor: üretim yükten fazlaysa fazlası bataryaya gidiyor, azsa eksik bataryadan karşılanıyor (batarya %20'nin altına inmiyor, verim %95). Batarya da yetmezse kalan kısım "karşılanamayan enerji" sayılıyor.</p>
+  <p>24, 48 ve 72 saatlik kesintiyi <b>her günde ayrı ayrı başlattık</b> (~293 başlangıç) ve üç üretim profiliyle çalıştırdık: gerçek ölçüm, GB tahmini ve B0. Düşük, orta ve yüksek olmak üzere üç yük senaryosu kullandık.</p>
+</section>
+
+<section>
+  <h2><span class="n">7</span>Ne öğrendik?</h2>
+  <ul>
+    <li>Ortalamaya bakarak (B0) planlama yapmak, <b>bulutlu günlerde sistemi olduğundan yeterli gösteriyor</b>. Yani tam da en tehlikeli günlerde yanıltıyor.</li>
+    <li>İyi bir kestirim modeli, karar sonucunu gerçeğe çok yakın veriyor. Bu yüzden ölçüm olmayan yerlerde planlama aracı olarak kullanılabilir.</li>
+    <li>Arayüzde panel × batarya kapasite haritası, her alan için "kötü günde de yetecek" boyutu gösteriyor.</li>
+  </ul>
+</section>
+
+<section class="wide limits">
+  <h2>Sınırlılıklar — sunumda açıkça söylenmeli</h2>
+  <ul>
+    <li><b>Toplanma alanları şu an örnek (varsayımsal) değerler.</b> H2 sonucu bu değerlere bağlı; gerçek alanlar e-Devlet AFAD sorgusundan derlenip <code>data/sites.csv</code> dosyasına girilecek.</li>
+    <li><b>Yük değerleri varsayım</b>, ölçülmüş değil. Veri tek bir çatı sisteminden geliyor ve konumun Konya olduğu yazarlarca teyit edilmedi. Kasım ve Aralık olmadığı için en kötü kış durumu eksik kalıyor.</li>
+    <li>Prototip resmî toplanma alanı belirlemez; yalnızca planlama amaçlı karar desteği sunar.</li>
+  </ul>
+</section>
+</div>
+
+<footer>Veri: Çunkaş, M., Arslan, S. ve Çevik, K. K. (2026). Photovoltaic (PV) Generation Dataset with Orientation Diversity. Zenodo. doi:10.5281/zenodo.19245713 (CC BY 4.0). · Araçlar: Python, pandas, scikit-learn, SciPy, Streamlit.</footer>
+</main>
+</body>
+</html>

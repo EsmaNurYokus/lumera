@@ -36,9 +36,11 @@ CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 html, body, [class*="css"] { font-family: 'Inter', system-ui, sans-serif; }
-.block-container { padding-top: 2rem; max-width: 1200px; }
+/* Streamlit'in üst çubuğu ~60px; içerik onun altından başlamalı */
+.block-container, [data-testid="stMainBlockContainer"] { padding-top: 5.5rem !important; max-width: 1200px; }
 h1 { font-weight: 700; letter-spacing: -0.02em; }
-.step { color:#e11d48; font-weight:600; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; }
+.step { color:#e11d48; font-weight:600; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase;
+        line-height:1.4; margin-bottom:-.6rem; }
 .lead { color:#57534e; font-size:1.05rem; max-width: 70ch; }
 .card { background:#fff; border:1px solid #e7e5e4; border-radius:14px; padding:1rem 1.2rem; height:100%; }
 .card .k { color:#78716c; font-size:.8rem; }

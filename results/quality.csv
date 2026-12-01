@@ -1,0 +1,11 @@
+bulgu,kanit,onlem
+Excel sayfasında başlık satırı yok,İlk satır doğrudan veri; 7080 satır × 21 sütun,"header=None ile okuma, adlar Readme sırasından atanır"
+Eksik / yinelenen kayıt,"Eksik hücre: 0, yinelenen (gün,saat): 0",Ek işlem gerekmiyor
+Total PV Power = 5 panelin toplamı,Tam eşit satır oranı: %100.0,Hedef sızıntısı — girdi listesinden çıkarıldı (diğer panel güçleri de)
+Rüzgâr hızı birimi şüpheli,"Readme: m/s, en yüksek değer 52 (m/s için aşırı yüksek; km/h olası)",Ağaç modelleri ölçekten bağımsız; yazarlardan teyit istenecek
+'Dewpoint' sütunu bağıl nem gibi davranıyor (YENİ),Aralık 7–94; satırların %91'inde sıcaklıktan büyük (çiy noktası sıcaklığı geçemez),Değişken 'bağıl nem (%)' olarak yorumlanır; raporda belirtilir
+Hava durumu kodlarının anlamı belgelenmemiş,"Dağılım: 1:18, 2:120, 3:112, 4:263, 5:1247, 6:34, 7:1278, 9:20, 10:3988; hiç görülmeyen kod: [8]",Kategorik (one-hot) kodlanır; anlamlar yazarlara sorulacak
+Kasım–Aralık verisi yok,Gün 1–295 → 01.01 – 22.10 (yıl varsayımı 2023),Kış kötü durumu Ocak–Şubat'a dayanır; sınırlılık olarak raporlanır
+Işınım 0 iken üretim > 0,1 satır,İhmal edilebilir; gündüz maskesi ışınım > 0
+Gündüz satırları,3268 / 7080 (%46),Ölçütler yalnızca gündüz; MAPE kullanılmaz
+Panel tepe güçleri,"PV-1: 285 W, PV-2: 288 W, PV-3: 310 W, PV-4: 290 W, PV-5: 272 W",Bir paneli dışarıda bırakma (LOPO) ile yönelim genellemesi test edilir
